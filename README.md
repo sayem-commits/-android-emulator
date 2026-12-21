@@ -7,12 +7,14 @@ SmoothDroid is a small, native Rust desktop frontend for Google's official Andro
 1. Install the stable Rust toolchain using [rustup](https://rustup.rs/) and the Visual Studio C++ Build Tools (Desktop development with C++).
 2. Install Android Studio once, or obtain Google's Android command-line tools and install them into `%LOCALAPPDATA%\Android\Sdk`. SmoothDroid's **SDK path** shows the expected folder. The `cmdline-tools\latest\bin\sdkmanager.bat` and `avdmanager.bat` files must exist there.
 3. Enable **Windows Hypervisor Platform** in Windows Features and hardware virtualization (Intel VT-x / AMD-V) in BIOS/UEFI. Reboot if Windows requests it.
-4. From this directory run:
+4. To build locally, run:
 
    ```powershell
    cargo build --release
    .\target\release\smoothdroid.exe
    ```
+
+   Alternatively, download `SmoothDroid-Windows-x64.exe` from this repository's **Actions → Windows executable → Artifacts** after a successful workflow run (artifact downloads require signing into GitHub). Version-tagged builds are also attached to GitHub Releases.
 
 5. Press **Set up Android** (downloads Google's emulator, platform tools, and Android 15 Google APIs x86_64 image; several GB), then **Start emulator**. After Android boots, choose **Install APK…**.
 
