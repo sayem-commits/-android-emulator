@@ -1,0 +1,23 @@
+[package]
+name = "smoothdroid"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight Windows frontend for Google's Android Emulator"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+rfd = "0.15"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_System_Threading", "Win32_Foundation"] }
+
+[package.metadata.bundle]
+name = "SmoothDroid"
+identifier = "com.smoothdroid.app"
