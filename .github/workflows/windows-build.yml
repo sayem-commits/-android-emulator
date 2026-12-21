@@ -38,8 +38,8 @@ jobs:
           @'
           SmoothDroid Windows x64 executable
 
-          This is a frontend only. Install Android Studio / Android SDK command-line tools first.
-          See README.md for prerequisites and setup instructions. Android SDK and emulator are not bundled.
+          Frontend only. QEMU and an Android-x86-compatible image are not bundled.
+          See README.md for prerequisites, setup instructions, and limitations.
           '@ | Set-Content dist/README.txt
 
       - name: Upload executable artifact
